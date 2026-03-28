@@ -1,6 +1,6 @@
 import { useState } from "react";
-import Pagination from "../components/Pagination";
-import Card from "../components/Card";
+import Pagination from "../../components/Pagination";
+import Card from "../../components/Card";
 
 export default function ProjectPage() {
   const [currentPage, setCurrentPage] = useState(1);
