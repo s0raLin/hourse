@@ -1,0 +1,1 @@
+export const fab = `fab fab-flower`

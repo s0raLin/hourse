@@ -1,6 +1,8 @@
+import { fab } from "./SpeedDial";
+
 export default function SpeedDial() {
   return (
-    <div className="fab fab-flower">
+    <div className={fab}>
       {/* a focusable div with tabIndex is necessary to work on all browsers. role="button" is necessary for accessibility */}
       <div
         tabIndex={0}

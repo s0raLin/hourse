@@ -1,24 +1,30 @@
+import { join, joinItem, center } from "./Pagination";
+
 interface PaginationProps {
   currentPage: number;
   totalPages: number;
   onPageChange: (page: number) => void;
 }
 
-export default function Pagination({ currentPage, totalPages, onPageChange }: PaginationProps) {
+export default function Pagination({
+  currentPage,
+  totalPages,
+  onPageChange,
+}: PaginationProps) {
   return (
-    <div className="join">
+    <div className={join}>
       <button
-        className={`join-item btn btn-square`}
+        className={joinItem}
         onClick={() => onPageChange(currentPage - 1)}
         disabled={currentPage === 1}
       >
         {"<"}
       </button>
-      <button className="join-item btn">
+      <button className={center}>
         Page {currentPage} of {totalPages}
       </button>
       <button
-        className={`join-item btn btn-square`}
+        className={joinItem}
         onClick={() => onPageChange(currentPage + 1)}
         disabled={currentPage === totalPages}
       >
@@ -27,3 +33,4 @@ export default function Pagination({ currentPage, totalPages, onPageChange }: Pa
     </div>
   );
 }
+

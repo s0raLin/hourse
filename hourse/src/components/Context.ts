@@ -1,0 +1,1 @@
+export const context = 'flex flex-col h-full gap-4 p-4 rounded-lg bg-base-200'

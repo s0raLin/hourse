@@ -1,12 +1,13 @@
 import { Routes, Route } from "react-router-dom";
-import HomePage from "../views/HomePage";
-import ProjectPage from "../views/ProjectPage";
-import SocialPage from "../views/SocialPage";
-import AllPage from "../views/AllPage";
+import HomePage from "../views/Home/HomePage";
+import ProjectPage from "../views/Project/ProjectPage";
+import SocialPage from "../views/Social/SocialPage";
+import AllPage from "../views/All/AllPage";
+import { context } from "./Context";
 
 export default function Context() {
   return (
-    <div className="flex flex-col h-full gap-4 p-4 rounded-lg bg-base-200">
+    <div className={context}>
       <Routes>
         <Route path="/home" element={<HomePage />} />
         <Route path="/project" element={<ProjectPage />} />
@@ -17,3 +18,4 @@ export default function Context() {
     </div>
   );
 }
+
